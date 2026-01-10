@@ -7,6 +7,11 @@
 	versao-4 -> capa personalizada + formulário cliente personalizada + formulário pedido personalizada + formulário pagamento personalizada + finalização personalizada;
 
 obs:
-1. versão-5 sera adicionada com banco de dados do próprio xampp, sendo possivel cadastrar cliente, pedido e pagamento.
-2. este site sera hospedado em servidor e link estará disponível em breve.
+1. versão-5 sera adicionada 
+	conectada ao banco de dados do próprio xampp,
+	possivel cadastrar cliente/pedido/pagamento,
+	sera criado arquivos txt para criação banco de daods e tabelas.
+
+*em breve* 
+este site sera hospedado em servidor e link estará disponível
 
