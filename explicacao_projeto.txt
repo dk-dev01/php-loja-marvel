@@ -1,0 +1,12 @@
+1. Este projeto foi desenvolvido como estudo da linguagem de programacao php, junto de html e css;
+2. Feito antes de conhecer o git e github/gitlab;
+3. Sera adicionado todo o projeto separado por pastas/versoes:
+	versao-1 -> apenas capa do site;
+	versao-2 -> apenas um unico formulário do site;
+	versao-3 -> capa + formulário cliente + formulário pedido + formulário pagamento + finalização;
+	versao-4 -> capa personalizada + formulário cliente personalizada + formulário pedido personalizada + formulário pagamento personalizada + finalização personalizada;
+
+obs:
+1. versão-5 sera adicionada com banco de dados do próprio xampp, sendo possivel cadastrar cliente, pedido e pagamento.
+2. este site sera hospedado em servidor e link estará disponível em breve.
+
